@@ -1,2 +1,2 @@
 # repospin-hello
-[![Try it live](http://localhost:8000/badge.svg)](http://localhost:8000/r/althafi07/repospin-hello)
+[![Try it live](https://repospin.dev/badge/althafi07/repospin-hello.svg)](https://repospin.dev/r/althafi07/repospin-hello)
